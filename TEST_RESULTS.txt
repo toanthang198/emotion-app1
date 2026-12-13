@@ -1,0 +1,15 @@
+test_content (test_content.Tests.test_content) ... ok
+test_progress (test_content.Tests.test_progress) ... ok
+test_questions (test_content.Tests.test_questions) ... ok
+test_session (test_content.Tests.test_session) ... ok
+test_art (test_adventure.AdventureTests.test_art) ... ok
+test_badges (test_adventure.AdventureTests.test_badges) ... ok
+test_first_stage_all_grades (test_adventure.AdventureTests.test_first_stage_all_grades) ... ok
+test_gate (test_adventure.AdventureTests.test_gate) ... ok
+test_reload (test_adventure.AdventureTests.test_reload) ... ok
+test_reviews (test_adventure.AdventureTests.test_reviews) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.046s
+
+OK

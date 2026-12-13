@@ -1,0 +1,51 @@
+# Lớp|Bài|Hướng dẫn|Câu hỏi|Đúng|Sai 1|Sai 2
+1|1|It is + màu sắc: dùng để nói vật có màu gì.|It ___ red.|is|am|are
+1|2|Số đếm đứng trước danh từ. Với hai trở lên, nhiều danh từ thêm -s.|I have two ___.|pens|pen|a pen
+1|3|A đứng trước danh từ số ít bắt đầu bằng âm phụ âm.|It is ___ cat.|a|an|two
+1|4|An đứng trước danh từ số ít bắt đầu bằng âm nguyên âm.|It is ___ apple.|an|a|two
+1|5|This is my ...: dùng để giới thiệu đồ vật của mình.|This ___ my bag.|is|am|are
+1|6|I have ...: dùng để nói em có gì.|I ___ two eyes.|have|has|is
+2|1|He chỉ bạn nam; she chỉ bạn nữ.|This is my sister. ___ is Mai.|She|He|It
+2|2|I have a ...: nói về một đồ vật em có.|I ___ a kite.|have|has|am
+2|3|Like + danh từ: nói về thứ em thích.|I ___ milk.|like|likes|liking
+2|4|In nghĩa là ở trong.|The bed is ___ my room.|in|on|under
+2|5|Danh từ số nhiều dùng are.|My shoes ___ black.|are|is|am
+2|6|Can + động từ nguyên mẫu: nói về khả năng.|I can ___.|swim|swims|swimming
+3|1|There is dùng với danh từ số ít.|There ___ a library.|is|are|am
+3|2|He hoặc she thường đi với động từ thêm -s ở hiện tại đơn.|He ___ books after school.|reads|read|reading
+3|3|It is + tính từ chỉ thời tiết.|It ___ sunny today.|is|are|am
+3|4|Under nghĩa là bên dưới.|The ball is ___ the table. (bên dưới)|under|on|behind
+3|5|Dùng on trước ngày trong tuần.|I have English ___ Monday.|on|at|in
+3|6|Dùng is khi giới thiệu nghề nghiệp của he hoặc she.|She ___ a doctor.|is|are|am
+4|1|Dùng at trước giờ cụ thể.|I get up ___ six o'clock.|at|on|in
+4|2|Because dùng để nêu lý do.|I like science ___ it is interesting.|because|but|or
+4|3|Where dùng để hỏi về địa điểm.|___ is the museum?|Where|When|Who
+4|4|Dùng by trước phương tiện trong cụm by bus, by bicycle.|I go to school ___ bus.|by|on|at
+4|5|Dùng feel để nói cảm xúc hoặc trạng thái.|I ___ tired today.|feel|feels|feeling
+4|6|He hoặc she: play đổi thành plays ở hiện tại đơn.|Hoa ___ badminton every week.|plays|play|playing
+5|1|Should + động từ nguyên mẫu: đưa ra lời khuyên.|You should ___ a rest.|take|takes|taking
+5|2|Quá khứ đơn: stay đổi thành stayed.|We ___ in a hotel last summer.|stayed|stay|stays
+5|3|There are dùng với danh từ số nhiều.|There ___ many birds near the lake.|are|is|am
+5|4|Should not + động từ nguyên mẫu: khuyên không nên làm gì.|We should not ___ water.|waste|wastes|wasting
+5|5|Will + động từ nguyên mẫu: nói về tương lai.|Anna will ___ her grandparents.|visit|visits|visited
+5|6|To + động từ nguyên mẫu có thể nêu mục đích.|I use a computer to ___ English.|learn|learns|learned
+1|7|A đứng trước từ chỉ vật số ít bắt đầu bằng âm phụ âm.|It is ___ star.|a|an|two
+1|8|Dùng the khi nhắc lại một vật đã nói tới.|I see a tree. ___ tree is green.|The|Two|An
+1|9|Good morning là lời chào buổi sáng.|Good ___! (chào buổi sáng)|morning|night|bye
+1|10|Is + tính từ để mô tả một vật.|The ball ___ small.|is|am|are
+2|7|Has dùng với it trong hiện tại đơn.|It ___ a long nose.|has|have|are
+2|8|He hoặc she dùng likes để nói sở thích.|He ___ corn.|likes|like|liking
+2|9|Dùng in khi nói ở trong phòng.|We are ___ the living room.|in|on|under
+2|10|With chỉ công cụ dùng để làm việc gì.|I eat soup ___ a spoon.|with|at|from
+3|7|Dùng in trước tên tháng.|My birthday is ___ May.|in|on|at
+3|8|Dùng in trước tên mùa.|It is cold ___ winter.|in|on|at
+3|9|There are dùng để nói có nhiều vật.|There ___ fifteen books.|are|is|am
+3|10|An đứng trước âm nguyên âm.|It is ___ ant.|an|a|two
+4|7|Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu.|___ straight.|Go|Goes|Going
+4|8|How much dùng để hỏi giá.|How ___ is the hat?|much|many|old
+4|9|Dùng in với buổi sáng, chiều, tối.|I read ___ the evening.|in|on|at
+4|10|Dùng does để hỏi với he hoặc she.|What ___ Lan bring?|does|do|is
+5|7|Tính từ thường đứng sau be.|Minh ___ helpful.|is|are|have
+5|8|Went là dạng quá khứ của go.|We ___ to the zoo yesterday.|went|go|goes
+5|9|First và then diễn tả thứ tự các bước.|First, cut the fruit. ___, mix it.|Then|Never|Yesterday
+5|10|Of diễn tả mối quan hệ giữa các danh từ.|Hanoi is the capital ___ Vietnam.|of|at|on

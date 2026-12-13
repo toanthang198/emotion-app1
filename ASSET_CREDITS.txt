@@ -1,0 +1,6 @@
+Some PNG illustrations are renderings of Noto Color Emoji glyphs.
+Noto Emoji: Copyright Google LLC. https://github.com/googlefonts/noto-emoji
+Font license: SIL Open Font License, version 1.1 (https://openfontlicense.org/open-font-license-official-text/).
+Noto Emoji artwork: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+No font files are redistributed. PNGs were rendered and resized for English Happy.
+Speech: synthesized by eSpeak, en-gb voice, and encoded as Ogg Vorbis using FFmpeg. No eSpeak or FFmpeg program binaries are included.
