@@ -9,6 +9,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-22.04
+    timeout-minutes: 120
 
     steps:
       - name: Checkout repository
@@ -62,11 +63,35 @@ jobs:
           unzip -o EnglishHappy_Adventure_v3.0.zip
           ls -la EnglishHappy_Adventure
 
+      - name: Fix Android compatibility
+        working-directory: EnglishHappy_Adventure
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from configparser import ConfigParser
+
+          path = Path("buildozer.spec")
+          config = ConfigParser(interpolation=None)
+          config.read(path, encoding="utf-8")
+
+          app = config["app"]
+          app["android.minapi"] = "24"
+          app["android.ndk_api"] = "24"
+          app["android.ndk"] = "28c"
+          app["android.accept_sdk_license"] = "True"
+          app["requirements"] = "python3,kivy==2.3.2"
+
+          with path.open("w", encoding="utf-8") as f:
+              config.write(f)
+
+          print(path.read_text(encoding="utf-8"))
+          PY
+
       - name: Build Android APK
         working-directory: EnglishHappy_Adventure
         run: |
-          sed -i '/^\[app\]/a android.accept_sdk_license = True' buildozer.spec
-          buildozer -v android debug
+          set -o pipefail
+          buildozer -v android debug 2>&1 | tee build.log
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
@@ -74,3 +99,11 @@ jobs:
           name: EnglishHappyAdventure-APK
           path: EnglishHappy_Adventure/bin/*.apk
           if-no-files-found: error
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Build-log
+          path: EnglishHappy_Adventure/build.log
+          if-no-files-found: ignore
