@@ -51,10 +51,13 @@ jobs:
 
           path = Path(android.__file__)
           code = path.read_text()
+
           old = 'latest_v_build_tools = sorted(available_v_build_tools)[-1]'
           new = 'latest_v_build_tools = parse("35.0.0")'
-          assert old in code, "Buildozer patch target not found"
+
+          assert old in code
           path.write_text(code.replace(old, new))
+
           print("Android Build Tools fixed to 35.0.0")
           PY
 
@@ -71,14 +74,21 @@ jobs:
           from configparser import ConfigParser
 
           path = Path("buildozer.spec")
+
           config = ConfigParser(interpolation=None)
           config.read(path, encoding="utf-8")
 
           app = config["app"]
+
+          app["p4a.branch"] = "develop"
+          app["android.api"] = "36"
           app["android.minapi"] = "24"
           app["android.ndk_api"] = "24"
-          app["android.ndk"] = "28c"
+          app["android.ndk"] = "29"
+
+          app["android.archs"] = "arm64-v8a, armeabi-v7a"
           app["android.accept_sdk_license"] = "True"
+          app["android.enable_androidx"] = "True"
           app["requirements"] = "python3,kivy==2.3.2"
 
           with path.open("w", encoding="utf-8") as f:
