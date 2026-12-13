@@ -12,15 +12,15 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
@@ -41,6 +41,21 @@ jobs:
           pip install buildozer==1.6.0
           pip install "setuptools<80" wheel
           pip install Cython==0.29.34
+
+      - name: Fix Android Build Tools
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import buildozer.targets.android as android
+
+          path = Path(android.__file__)
+          code = path.read_text()
+          old = 'latest_v_build_tools = sorted(available_v_build_tools)[-1]'
+          new = 'latest_v_build_tools = parse("35.0.0")'
+          assert old in code, "Buildozer patch target not found"
+          path.write_text(code.replace(old, new))
+          print("Android Build Tools fixed to 35.0.0")
+          PY
 
       - name: Extract source code
         run: |
